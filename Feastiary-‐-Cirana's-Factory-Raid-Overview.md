@@ -1,0 +1,9 @@
+Cirana's Factory Raid, or CFR for short, is a vertical slice of gameplay of the full game Feastiary. The scenario is custom made for the 2024 Weight Gaming Gain Jam. The mechanics of Feastiary have _not_ already been developed, the only assets reused are basic prototype art and the design doc for mechanics. The entire Godot project built for the game was done from scratch. Some free assets, such as sound effects and scripts, have been imported.
+
+CFR does not connect to the main game. It's a separate self-contained story and its codebase will be built with less scaling in mind. The majority of controls and abilities are hardcoded.
+
+The biggest difference gameplay wise to the main game is that CFR is a singular set of linear levels instead of a roguelike. Cirana starts with a predefined loadout of spells and a Staff weapon enabling a short range teleport, without random drops of different items. Additionally, weight levels are scripted and are tied to progression though the story rather than the player's performance eating monsters. Each level can be more specialized on the tools that Cirana has, like having obstacles that require teleporting, but the game will be less replayable and random. The "Unexpected" portion of the game jam theme is mostly conveyed through the narrative.
+
+Mechanically the game is simpler and easier to understand. There's no power ups or items to collect, only a single set of spells to use, and less stats to keep track of since Cirana's strength is tied to story progression.
+
+Each level, which unlike the main game some rooms may have no enemies, will be broken up by visual novel style story segments. The majority of dialogue is from Cirana herself and her reading from the Feastiary.
